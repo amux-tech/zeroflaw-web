@@ -3,7 +3,7 @@
 // 1) Point the site at your live backend by editing ZEROFLAW_API_BASE_URL below,
 //    or by defining window.ZEROFLAW_API_BASE_URL in api-config.js (highest priority).
 // 2) Local development automatically falls back to http://localhost:8080.
-const ZEROFLAW_API_BASE_URL = "https://onrender.com";
+const ZEROFLAW_API_BASE_URL = "https://zeroflaw-core.onrender.com";
 
 (function () {
   "use strict";
