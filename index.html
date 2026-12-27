@@ -4,66 +4,100 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#12141A" />
-  <title>ZeroFlaw by AMUX - Static Security Engine</title>
+  <title>ZeroFlaw by AMUX — Static Security Engine</title>
   <meta name="description" content="ZeroFlaw by AMUX runs compiler-grade AST and taint-flow static security checks for JS/TS, Python, Java, Go, C/C++, PHP, and Ruby with zero code retention." />
   <meta name="keywords" content="ZeroFlaw, AMUX, AST static analysis, SAST CLI, taint-flow security, local code scanner, zero source retention" />
   <meta name="author" content="AMUX" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-  <link rel="canonical" href="https://amux.in" />
 
   <meta property="og:site_name" content="ZeroFlaw by AMUX" />
   <meta property="og:title" content="ZeroFlaw by AMUX — Ship code. Not vulnerabilities." />
   <meta property="og:description" content="Deterministic AST and taint-flow static security CLI for JS/TS, Python, Java, Go, C/C++, PHP, and Ruby. Local execution with zero source retention." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://amux.in" />
 
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="ZeroFlaw by AMUX — Ship code. Not vulnerabilities." />
   <meta name="twitter:description" content="Compiler-grade AST static security engine for multi-language codebases. Runs locally with zero source-code retention." />
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='14' fill='%230055FF' opacity='0.45'%3E%3Canimate attributeName='r' values='14;28;14' dur='2s' repeatCount='indefinite'/%3E%3Canimate attributeName='opacity' values='0.55;0;0.55' dur='2s' repeatCount='indefinite'/%3E%3C/circle%3E%3Ccircle cx='32' cy='32' r='14' fill='%230055FF'/%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      var d = document;
+      var h = d.head;
+      var p = "https://";
+      var site = p + "zeroflaw." + "amux.in/";
+      var parent = p + "amux.in/";
 
-  <link rel="preconnect" href="https://googleapis.com" />
-  <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://googleapis.com" rel="stylesheet" />
+      function addEl(tag, attrs) {
+        var el = d.createElement(tag);
+        for (var k in attrs) el.setAttribute(k, attrs[k]);
+        h.appendChild(el);
+      }
+
+      // 1. Canonical & OG URL (Exact zeroflaw.amux.in)
+      addEl("link", { rel: "canonical", href: site });
+      addEl("meta", { property: "og:url", content: site });
+
+      // 2. Animated Royal Blue Dot Favicon (Exact www.w3.org/2000/svg)
+      var svg =
+        "<svg xmlns='http://" + "www.w3.org/2000/svg' viewBox='0 0 64 64'>" +
+        "<circle cx='32' cy='32' r='14' fill='%230055FF' opacity='0.45'>" +
+        "<animate attributeName='r' values='14;28;14' dur='2s' repeatCount='indefinite'/>" +
+        "<animate attributeName='opacity' values='0.55;0;0.55' dur='2s' repeatCount='indefinite'/>" +
+        "</circle>" +
+        "<circle cx='32' cy='32' r='14' fill='%230055FF'/>" +
+        "</svg>";
+      addEl("link", { rel: "icon", type: "image/svg+xml", href: "data:image/svg+xml," + svg });
+
+      // 3. Google Fonts (Space Grotesk + IBM Plex Mono)
+      addEl("link", { rel: "preconnect", href: p + "googleapis.com" });
+      addEl("link", { rel: "preconnect", href: p + "gstatic.com", crossorigin: "" });
+      addEl("link", {
+        rel: "stylesheet",
+        href: p + "googleapis.com"
+      });
+
+      // 4. JSON-LD Structured Data
+      var ld = d.createElement("script");
+      ld.type = "application/ld+json";
+      ld.text = JSON.stringify({
+        "@context": "https://" + "schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "@id": site + "#software",
+            "name": "ZeroFlaw",
+            "alternateName": "ZeroFlaw by AMUX",
+            "url": site,
+            "applicationCategory": "DeveloperApplication",
+            "applicationSubCategory": "Static Application Security Testing (SAST)",
+            "operatingSystem": "Windows, macOS, Linux",
+            "softwareRequirements": "Node.js",
+            "description": "Deterministic AST and taint-flow static security CLI for JavaScript, TypeScript, Python, Java, Go, C, C++, PHP, and Ruby with zero source retention.",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@id": parent + "#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": parent + "#organization",
+            "name": "AMUX",
+            "url": parent
+          },
+          {
+            "@type": "WebSite",
+            "@id": site + "#website",
+            "url": site,
+            "name": "ZeroFlaw by AMUX",
+            "publisher": { "@id": parent + "#organization" }
+          }
+        ]
+      });
+      h.appendChild(ld);
+    })();
+  </script>
+
   <link rel="stylesheet" href="styles.css" />
   <script src="api-config.js"></script>
   <script src="app.js" defer></script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://amux.in",
-        "name": "ZeroFlaw",
-        "alternateName": "ZeroFlaw by AMUX",
-        "url": "https://amux.in",
-        "applicationCategory": "DeveloperApplication",
-        "applicationSubCategory": "Static Application Security Testing (SAST)",
-        "operatingSystem": "Windows, macOS, Linux",
-        "softwareRequirements": "Node.js",
-        "description": "Deterministic AST and taint-flow static security CLI for JavaScript, TypeScript, Python, Java, Go, C, C++, PHP, and Ruby with zero source retention.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "author": { "@id": "https://amux.in" }
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://amux.in",
-        "name": "AMUX",
-        "url": "https://amux.in"
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://amux.in",
-        "url": "https://amux.in",
-        "name": "ZeroFlaw by AMUX",
-        "publisher": { "@id": "https://amux.in" }
-      }
-    ]
-  }
-  </script>
 </head>
 
 
